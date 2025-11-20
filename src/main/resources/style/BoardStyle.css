@@ -1,0 +1,36 @@
+.root {
+    -fx-background-color: #28A4FE;
+}
+
+
+#mainGridPane {
+    -fx-background-color: #1266F4;
+    -fx-background-radius: 15;
+    -fx-border-color: #28A4FE;
+    -fx-border-width: 5;
+    -fx-border-radius: 10;
+    -fx-hgap: 10;
+    -fx-vgap: 10;
+    -fx-padding: 10;
+}
+
+
+.button {
+    -fx-background-color: #E7AED1;
+    -fx-background-radius: 10;
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-fill: red;
+    -fx-border-width: 10;
+    -fx-cursor: pointer;
+}
+
+
+.button:hover {
+    -fx-effect: dropshadow(three-pass-box, rgb(150, 24, 252),10,0.5,0,0);
+}
+
+
+.button:pressed {
+    -fx-effect: dropshadow(three-pass-box, rgb(255, 0, 146),10,0.5,0,0);
+}
